@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Konversi Nilai Rapor — SMAN 1 Kamal Bangkalan</title>
+<meta name="theme-color" content="#0F766E">
+<meta name="description" content="Katrol dan olah nilai rapor untuk guru.">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="./css/style.css?v=1.0.0">
+</head>
+<body>
+<div id="boot" style="min-height:100vh;display:grid;place-items:center;color:#64748B;font-family:system-ui">Memuat…</div>
+
+<!-- Halaman masuk (W-01) & akses ditolak (W-02) -->
+<div id="login" class="hidden"></div>
+
+<!-- Aplikasi -->
+<div id="app" class="hidden">
+  <div id="scrim"></div>
+  <aside id="sidebar" aria-label="Navigasi utama"></aside>
+  <div id="main">
+    <div id="offline" class="hidden">Anda sedang offline — perubahan akan disimpan saat tersambung kembali.</div>
+    <header id="topbar">
+      <button class="burger" id="burger" aria-label="Buka menu"></button>
+      <h1 id="judul">Dashboard</h1>
+      <div class="kelas-pick hidden" id="kelasPick"></div>
+      <div class="who" id="who"></div>
+    </header>
+    <main id="halaman"></main>
+  </div>
+  <nav id="bottomnav" aria-label="Navigasi bawah"></nav>
+</div>
+
+<div id="overlay"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<script src="./js/config.js?v=1.0.0"></script>
+<script src="./js/hitung.js?v=1.0.0"></script>
+<script src="./js/core.js?v=1.0.0"></script>
+<script src="./js/ui.js?v=1.0.0"></script>
+<script src="./js/impor.js?v=1.0.0"></script>
+<script src="./js/p_guru.js?v=1.0.0"></script>
+<script src="./js/p_nilai.js?v=1.0.0"></script>
+<script src="./js/p_hasil.js?v=1.0.0"></script>
+<script src="./js/p_admin.js?v=1.0.0"></script>
+<script src="./js/app.js?v=1.0.0"></script>
+</body>
+</html>
